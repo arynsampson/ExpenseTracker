@@ -9,16 +9,32 @@ public class Main {
         System.out.println("Welcome to Expense Tracker! \n");
 
         for (int optionPosition = 0; optionPosition < options.length; optionPosition++) {
-            System.out.println((optionPosition + 1) + ". " +options[optionPosition]);
+            System.out.println((optionPosition + 1) + ". " + options[optionPosition]);
         }
 
         System.out.println("\nPlease select an option:");
 
-        String option = scanner.nextLine();
+        String inputChoice = scanner.nextLine();
 
-        System.out.println("You have selected: ");
+        switch (inputChoice) {
+            case "1":
+                inputChoice = "0";
+                break;
+            case "2":
+                inputChoice = "1";
+                break;
+            case "3":
+                inputChoice = "2";
+                break;
+            case "4":
+                inputChoice = "3";
+                break;
+            default:
+                System.out.println("Try again.");
+                break;
+        }
 
-        System.out.println(options[Integer.parseInt(option)]);
+        System.out.println("You have selected: " + options[Integer.parseInt(inputChoice)]);
 
         scanner.close();
 
