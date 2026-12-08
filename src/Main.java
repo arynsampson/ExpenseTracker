@@ -61,6 +61,8 @@ public class Main {
 
         // TODO: add validation for expense amount
 
+        // TODO: adjust expenseAmount to display two decimal points
+
         Expense expense = new Expense(expenseDescription, Double.parseDouble(expenseAmount));
         expenses.add(expense);
     }
@@ -76,7 +78,19 @@ public class Main {
         }
     }
 
-    public static void viewTotalSpending() {}
+    public static void viewTotalSpending() {
+        if (expenses.isEmpty()) {
+            System.out.println("Expenses list is empty. Please come back after adding an expense.");
+        } else {
+            double totalExpenses = 0;
+
+            for (Expense expense : expenses) {
+                totalExpenses += expense.getAmount();
+            }
+
+            System.out.printf("You total spending is: R%.2f%n", totalExpenses);
+        }
+    }
 
     public static int validateNumberInput(String input) {
         int selection;
