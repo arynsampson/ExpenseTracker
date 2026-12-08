@@ -34,8 +34,10 @@ public class Main {
                     addExpense();
                     break;
                 case 2:
+                    viewExpenses();
                     break;
                 case 3:
+                    viewTotalSpending();
                     break;
                 case 4:
                     System.out.println(("Goodbye now."));
@@ -63,6 +65,10 @@ public class Main {
         expenses.add(expense);
     }
 
+    public static void viewExpenses() {}
+
+    public static void viewTotalSpending() {}
+
     public static int validateNumberInput(String input) {
         int selection;
 
@@ -78,4 +84,5 @@ public class Main {
     public static boolean numberFallsInRange(int selection) {
         return selection >= 1 && selection <= options.length;
     }
+
 }
