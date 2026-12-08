@@ -8,7 +8,7 @@ public class Main {
 
     public static void main(String[] args) {
         while (true) {
-            System.out.println("Welcome to Expense Tracker! \n");
+            System.out.println("\nWelcome to Expense Tracker! \n");
 
             for (int optionPosition = 0; optionPosition < options.length; optionPosition++) {
                 System.out.println((optionPosition + 1) + ". " + options[optionPosition]);
@@ -57,7 +57,7 @@ public class Main {
         System.out.println("Add expense amount: ");
         String expenseAmount = scanner.nextLine();
 
-        System.out.println("You added: \n" + expenseDescription + ": " + "R" + expenseAmount + "\n");
+        System.out.println("\nYou added: \n" + expenseDescription + ": " + "R" + expenseAmount);
 
         // TODO: add validation for expense amount
 
@@ -67,10 +67,11 @@ public class Main {
 
     public static void viewExpenses() {
         if (expenses.isEmpty()) {
-            System.out.println("Expenses list is empty. Please come back after adding an expense. \n");
+            System.out.println("Expenses list is empty. Please come back after adding an expense.");
         } else {
+            System.out.print("You have chosen to view your expenses. Your expenses are: \n");
             for (Expense expense : expenses) {
-                System.out.println(expense.getDescription() + ": " + expense.getAmount());
+                System.out.println(expense.getDescription() + ": " + "R" + expense.getAmount());
             }
         }
     }
