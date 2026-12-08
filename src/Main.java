@@ -65,7 +65,15 @@ public class Main {
         expenses.add(expense);
     }
 
-    public static void viewExpenses() {}
+    public static void viewExpenses() {
+        if (expenses.isEmpty()) {
+            System.out.println("Expenses list is empty. Please come back after adding an expense. \n");
+        } else {
+            for (Expense expense : expenses) {
+                System.out.println(expense.getDescription() + ": " + expense.getAmount());
+            }
+        }
+    }
 
     public static void viewTotalSpending() {}
 
