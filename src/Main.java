@@ -57,8 +57,9 @@ public class Main {
 
         System.out.println("You added: \n" + expenseDescription + ": " + "R" + expenseAmount + "\n");
 
-        Expense expense = new Expense(expenseDescription, Double.parseDouble(expenseAmount));
+        // TODO: add validation for expense amount
 
+        Expense expense = new Expense(expenseDescription, Double.parseDouble(expenseAmount));
         expenses.add(expense);
     }
 
